@@ -2,11 +2,12 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": "352dcb89-8e6a-4655-a9ef-fe9cefdcfaef"
   },
   "newProjectRoot": "projects",
   "projects": {
-    "webPortalBKN": {
+    "bkn": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -56,10 +57,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "webPortalBKN:build:production"
+              "buildTarget": "bkn:build:production"
             },
             "development": {
-              "buildTarget": "webPortalBKN:build:development"
+              "buildTarget": "bkn:build:development"
             }
           },
           "defaultConfiguration": "development"
